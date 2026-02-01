@@ -1,4 +1,4 @@
-.weather_card{
+.weather_cards{
     display: flex;
-    justify-content: space-between;
+    
 }
